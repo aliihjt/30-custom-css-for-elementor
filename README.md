@@ -2,6 +2,8 @@
 
 This repository showcases **30 real-world CSS snippets** written specifically for use with the **Elementor** WordPress page builder.
 
+<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+
 Each snippet is tailored to enhance user experience, interactivity, and modern UI/UX practices without relying on third-party plugins. All code is clean, responsive, and easily copy-paste ready into Elementor’s “Custom CSS” field.
 
 ---
